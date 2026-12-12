@@ -1,0 +1,70 @@
+cat > templates/index.html <<'HTML'
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Firewall Rule Simulator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>FIREWALL RULE SIMULATOR</h1>
+    <p>Network Traffic Monitoring & Rule Management</p>
+
+    <div class="card">
+        <h2>Create Firewall Rule</h2>
+
+        <input id="ruleIP" placeholder="IP Address (e.g. 192.168.1.10 or *)">
+        <input id="rulePort" type="number" placeholder="Port Number">
+
+        <select id="ruleProtocol">
+            <option value="ANY">ANY</option>
+            <option value="TCP">TCP</option>
+            <option value="UDP">UDP</option>
+        </select>
+
+        <select id="ruleAction">
+            <option value="ALLOW">ALLOW</option>
+            <option value="BLOCK">BLOCK</option>
+        </select>
+
+        <button onclick="addRule()">Add Rule</button>
+    </div>
+
+    <div class="card">
+        <h2>Simulate Network Traffic</h2>
+
+        <input id="trafficIP" placeholder="Source IP Address">
+        <input id="trafficPort" type="number" placeholder="Destination Port">
+
+        <select id="trafficProtocol">
+            <option value="TCP">TCP</option>
+            <option value="UDP">UDP</option>
+        </select>
+
+        <button onclick="simulateTraffic()">Check Traffic</button>
+
+        <h2 id="result">Waiting for traffic...</h2>
+    </div>
+
+    <div class="card">
+        <h2>Firewall Rules</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>IP Address</th>
+                    <th>Port</th>
+                    <th>Protocol</th>
+                    <th>Action</th>
+                    <th>Delete</th>
+                </tr>
+            </thead>
+            <tbody id="rulesTable"></tbody>
+        </table>
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
+HTML
