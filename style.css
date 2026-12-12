@@ -1,0 +1,79 @@
+cat > static/style.css <<'CSS'
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b1220;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 25px;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    color: #38bdf8;
+}
+
+.container > p {
+    text-align: center;
+    color: #94a3b8;
+}
+
+.card {
+    background: #172033;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 25px 0;
+    border: 1px solid #334155;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    background: #0b1220;
+    color: white;
+    border: 1px solid #475569;
+    border-radius: 6px;
+}
+
+button {
+    background: #0284c7;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #0369a1;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #475569;
+    text-align: center;
+}
+
+.allow {
+    color: #4ade80;
+}
+
+.block {
+    color: #f87171;
+}
+CSS
